@@ -21,17 +21,21 @@ Everything listed here works on public information, without an account on the ta
 
 ## Checklist
 
-A short order of work. Each row points to the section with the tools.
+A short order of work. Each step has its own section below.
 
-| Step | Goal | Section |
-|---|---|---|
-| 1 | HTTPS everywhere, trusted certificate, automatic renewal, TLS 1.2 and 1.3 only | [TLS and certificates](#tls-and-certificates) |
-| 2 | `Strict-Transport-Security`, `Content-Security-Policy`, `X-Content-Type-Options`, `Referrer-Policy`, framing policy | [Security headers](#security-headers) |
-| 3 | SPF, DKIM and DMARC moving to `p=reject`, also on domains that send no email | [Email authentication](#email-authentication) |
-| 4 | No dangling DNS record pointing to a deleted cloud resource | [Subdomains and takeover](#subdomains-and-takeover) |
-| 5 | A `/.well-known/security.txt` with a contact | [security.txt and disclosure](#securitytxt-and-disclosure) |
-| 6 | No readable `.git`, `.env`, backups or debug pages | [Exposed files](#exposed-files) |
-| 7 | The same checks in CI, so a deploy cannot silently undo them | [Continuous checks in CI](#continuous-checks-in-ci) |
+**1. TLS.** HTTPS everywhere, a trusted certificate, automatic renewal, TLS 1.2 and 1.3 only.
+
+**2. Headers.** `Strict-Transport-Security`, `Content-Security-Policy`, `X-Content-Type-Options`, `Referrer-Policy` and a framing policy.
+
+**3. Email.** SPF, DKIM and DMARC moving to `p=reject`, also on domains that send no email.
+
+**4. DNS.** No dangling record pointing to a deleted cloud resource.
+
+**5. Disclosure.** A `/.well-known/security.txt` with a contact.
+
+**6. Exposed files.** No readable `.git`, `.env`, backups or debug pages.
+
+**7. CI.** The same checks on every deploy, so a release cannot silently undo them.
 
 ## Security headers
 
