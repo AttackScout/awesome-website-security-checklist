@@ -47,6 +47,7 @@ A short order of work. Each step has its own section below.
 - [HSTS Preload List](https://hstspreload.org/) - Checks a domain's eligibility for, and submits it to, the browser HSTS preload list.
 - [Permissions Policy generator](https://www.permissionspolicy.com/) - Builds a `Permissions-Policy` header feature by feature.
 - [content-security-policy.com](https://content-security-policy.com/) - Reference of every CSP directive with examples.
+- [Security headers checker](https://gigs.marginnotes.me/tools/security-headers/) - Free in-browser check of a URL's security response headers with a grade and fixes.
 - [shcheck](https://github.com/santoru/shcheck) - Command line checker for security headers.
 - [OWASP Secure Headers Project](https://owasp.org/www-project-secure-headers/) - Recommended values for each security header, and which ones to remove.
 - [OWASP HTTP Headers Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html) - Short guide to the headers that matter.
