@@ -139,6 +139,7 @@ A short order of work. Each step has its own section below.
 - [attackscout-cli](https://github.com/AttackScout/attackscout-cli) - Command line audit of a domain's public exposure: headers, TLS, DMARC and deadlines.
 - [nuclei](https://github.com/projectdiscovery/nuclei) - Template based scanner for misconfigurations and known issues.
 - [httpx](https://github.com/projectdiscovery/httpx) - Probes many hosts at once for status, title, TLS and technology.
+- [secaudit](https://github.com/wiks-sq/secaudit) - Passive command line audit of a site and its domain: headers, TLS, DNS, email and CVEs for the detected stack.
 - [Nikto](https://github.com/sullo/nikto) - Web server scanner for dangerous files and outdated software.
 - [WhatWeb](https://github.com/urbanadventurer/WhatWeb) - Identifies the technologies and versions a site exposes.
 - [pshtt](https://github.com/cisagov/pshtt) - CISA scanner for HTTPS and HSTS best practices across many domains.
