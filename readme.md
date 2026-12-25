@@ -147,6 +147,7 @@ A short order of work. Each step has its own section below.
 - [Shodan](https://www.shodan.io/) - Search engine for exposed services and banners on Internet hosts.
 - [Google Safe Browsing site status](https://transparencyreport.google.com/safe-browsing/search) - Checks whether Google flags a site as unsafe.
 - [VirusTotal](https://www.virustotal.com/) - URL and domain reputation across many security vendors.
+- [ShipGuard](https://shipguard.kasumi-lab.duckdns.org) - Free deterministic 23-check launch-hygiene receipt for public HTTPS sites: headers, cookies, crawlers, exposed files.
 
 ## Continuous checks in CI
 
