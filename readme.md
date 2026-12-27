@@ -77,6 +77,7 @@ A short order of work. Each step has its own section below.
 - [MxToolbox DMARC lookup](https://mxtoolbox.com/dmarc.aspx) - Checks the DMARC record and its syntax.
 - [MxToolbox SPF lookup](https://mxtoolbox.com/spf.aspx) - Checks the SPF record, including the 10 lookup limit.
 - [EasyDMARC DMARC lookup](https://easydmarc.com/tools/dmarc-lookup) - Free DMARC record checker.
+- [DomainPosture](https://domainposture.domainposture-hq.workers.dev/) - Checks DMARC, SPF, DKIM, SSL/HTTPS and RDAP domain expiry, graded A-F with copy-paste fixes.
 - [Kitterman SPF validator](https://www.kitterman.com/spf/validate.html) - Validates SPF syntax and tests a sender against a record.
 - [mail-tester](https://www.mail-tester.com/) - Send a message and get SPF, DKIM, DMARC and content scores.
 - [DKIM Validator](https://dkimvalidator.com/) - Send a message and see whether its DKIM signature verifies.
