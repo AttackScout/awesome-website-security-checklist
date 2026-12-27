@@ -40,6 +40,7 @@ A short order of work. Each step has its own section below.
 ## Security headers
 
 - [Security Headers](https://securityheaders.com/) - Grades the HTTP response headers of any URL and explains each missing one.
+- [SitePosture](https://siteposture.domainposture-hq.workers.dev/) - Grades a site's security headers, HTTPS redirects and launch/SEO readiness from A+ to F, with fixes.
 - [MDN HTTP Observatory](https://developer.mozilla.org/en-US/observatory) - Mozilla's scanner for headers, cookies and redirections, with a score and fixes.
 - [CSP Evaluator](https://csp-evaluator.withgoogle.com/) - Finds bypasses in a Content Security Policy.
 - [csp-evaluator](https://github.com/google/csp-evaluator) - Library behind CSP Evaluator, usable in your own tooling.
