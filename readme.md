@@ -147,6 +147,7 @@ A short order of work. Each step has its own section below.
 - [Shodan](https://www.shodan.io/) - Search engine for exposed services and banners on Internet hosts.
 - [Google Safe Browsing site status](https://transparencyreport.google.com/safe-browsing/search) - Checks whether Google flags a site as unsafe.
 - [VirusTotal](https://www.virustotal.com/) - URL and domain reputation across many security vendors.
+- [Eon Foundry Website Check](https://eonfoundry.dev/en/tools/website-check) - Tests a homepage for eight basics, from HTTPS to cookies, and recognizes four CMS.
 
 ## Continuous checks in CI
 
