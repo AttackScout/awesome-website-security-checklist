@@ -122,6 +122,8 @@ A short order of work. Each step has its own section below.
 
 ## Exposed files
 
+These tools look for private files. Use them on your own site only, or with the owner's written agreement: without it, this can be an offence (in France, article 323-1 of the Penal Code).
+
 - [GitTools](https://github.com/internetwache/GitTools) - Finds and extracts websites with an exposed `.git` directory.
 - [git-dumper](https://github.com/arthaud/git-dumper) - Downloads a Git repository left on a web server, to measure the leak.
 - [SecLists](https://github.com/danielmiessler/SecLists) - Word lists of common sensitive paths, backups and configuration files.
