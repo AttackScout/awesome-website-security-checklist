@@ -149,6 +149,7 @@ These tools look for private files. Use them on your own site only, or with the 
 - [Shodan](https://www.shodan.io/) - Search engine for exposed services and banners on Internet hosts.
 - [Google Safe Browsing site status](https://transparencyreport.google.com/safe-browsing/search) - Checks whether Google flags a site as unsafe.
 - [VirusTotal](https://www.virustotal.com/) - URL and domain reputation across many security vendors.
+- [FarSec Website Security Checker](https://farsec.com.pk/security-check.html) - Grades HTTPS, headers, SPF, DKIM and DMARC, and lists registered look-alike domains.
 
 ## Continuous checks in CI
 
